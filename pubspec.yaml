@@ -1,0 +1,19 @@
+name: mytunnel
+description: WOLF TUNNEL VPN
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  flutter_v2ray: ^1.0.10
+  url_launcher: ^6.3.0
+  share_plus: ^10.0.0
+  crypto: ^3.0.3
+  file_picker: ^8.1.2
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+flutter:
+  uses-material-design: true
